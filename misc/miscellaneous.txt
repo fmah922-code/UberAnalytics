@@ -1,0 +1,11 @@
+Start a Virtual Environment in Python
+
+-- Make sure to download python.
+
+-- python -m venv VirtualEnv <- initializes Virtual Environment
+-- VirtualEnv/Scripts/Activate <- Activates Virtual Environment
+-- pip install -r requirements.txt <- downloads packages in the requirements.txt folder.
+-- pip install `package name` <- Installs packages only on the VirtualEnv
+
+-- ALWAYS remember to initialize and start up a Virtual Environment before coding.
+-- Make sure to download python.
